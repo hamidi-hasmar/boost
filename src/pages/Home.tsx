@@ -8,7 +8,7 @@ function Home() {
 
   return (
     <div>
-      <div className="grid grid-cols-5 gap-5 w-1/2 mx-auto">
+      <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-5 w-3/4 p-1 md:p-2 lg:p-0 mx-auto">
         {results?.map((item, index) => (
           <Suspense key={index} fallback={<p>Loading...</p>}>
             <GridView key={index} url={item.url} name={item.name} />
