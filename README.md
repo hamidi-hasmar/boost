@@ -9,7 +9,12 @@ This template provides a minimal setup to get React working in Vite with HMR and
 - Vite
 - TailwindCSS
 - Redux Toolkit
-- Axios
+
+## Clone repository
+
+```sh
+git clone https://github.com/hamidi-hasmar/boost.git
+```
 
 ## Run Development
 
@@ -17,3 +22,5 @@ This template provides a minimal setup to get React working in Vite with HMR and
 npm install
 npm run dev
 ```
+
+app will be running on `http://localhost:5173`
